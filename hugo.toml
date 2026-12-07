@@ -68,28 +68,23 @@ disableKinds = ["taxonomy", "term"]
     keywords = "Haofeng Ma, time-series forecasting, deep learning, AI agents, large language models, quantitative finance"
 
   [[languages.en.menu.main]]
-    name = "Posts"
-    weight = 1
-    url = "posts/"
-
-  [[languages.en.menu.main]]
     name = "News"
-    weight = 2
+    weight = 1
     url = "news/"
 
   [[languages.en.menu.main]]
     name = "Publications"
-    weight = 3
+    weight = 2
     url = "publications/"
 
   [[languages.en.menu.main]]
     name = "Projects"
-    weight = 4
+    weight = 3
     url = "projects/"
 
   [[languages.en.menu.main]]
     name = "About Me"
-    weight = 5
+    weight = 4
     url = "about/"
 
 [languages.zh]
@@ -107,26 +102,21 @@ disableKinds = ["taxonomy", "term"]
     keywords = "麻豪峰, 时间序列预测, 深度学习, 智能体, 大语言模型, 金融量化"
 
   [[languages.zh.menu.main]]
-    name = "文章"
-    weight = 1
-    url = "posts/"
-
-  [[languages.zh.menu.main]]
     name = "动态"
-    weight = 2
+    weight = 1
     url = "news/"
 
   [[languages.zh.menu.main]]
     name = "论文"
-    weight = 3
+    weight = 2
     url = "publications/"
 
   [[languages.zh.menu.main]]
     name = "项目"
-    weight = 4
+    weight = 3
     url = "projects/"
 
   [[languages.zh.menu.main]]
     name = "关于我"
-    weight = 5
+    weight = 4
     url = "about/"
