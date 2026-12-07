@@ -19,11 +19,13 @@ slug = "publications"
 
   <article class="research-entry" id="evolutionary-forecasting">
     <h2>To See Far, Look Close: Evolutionary Forecasting for Long-term Time Series</h2>
-    <p class="research-meta"><span class="research-venue">Under review</span></p>
+    <p class="research-meta"><span class="research-venue">NeurIPS 2026 Poster</span></p>
     <p class="research-authors">Jiaming Ma, Siyuan Mu, Ruilin Tang, <strong>Haofeng Ma</strong>, Qihe Huang, Zhengyang Zhou, Pengkun Wang, Binwu Wang, Yang Wang</p>
     <p>该工作研究长期时间序列的直接预测范式，并提出“训练看近、推理看远”的 Evolutionary Forecasting：训练时学习较短的高置信预测窗口，推理时按区块逐步向更远的预测范围外推。</p>
     <p class="research-links">
+      <a href="https://arxiv.org/abs/2601.23114" target="_blank" rel="noopener">arXiv</a>
       <a href="https://openreview.net/pdf?id=PFfOPbcZCE" target="_blank" rel="noopener">OpenReview PDF</a>
+      <a href="https://github.com/PoorOtterBob/EvolutionaryForecasting" target="_blank" rel="noopener">GitHub</a>
     </p>
   </article>
 </div>
