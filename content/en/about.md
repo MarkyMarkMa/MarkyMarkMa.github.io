@@ -22,8 +22,7 @@ slug = "about"
 ## Education
 
 **University of Nottingham Ningbo China**  
-Mathematics and Applied Mathematics, 2024–2028  
-Average mark: 74/100 · GPA: 4.0
+Mathematics and Applied Mathematics, 2024–2028
 
 Relevant coursework includes Core Mathematics, Applied Mathematics, Algebra, Probability and Statistics, Mathematical Software, and Foundations of Physics.
 
@@ -33,4 +32,4 @@ Python · MATLAB · LaTeX · Academic writing in English
 
 ## Contact
 
-The best way to reach me is by [email](mailto:smyhm1@nottingham.edu.cn). You can also connect with me on [LinkedIn](https://www.linkedin.com/in/haofeng-ma-a08352364) or view my work on [GitHub](https://github.com/MarkyMarkMa).
+The best way to reach me is by [email](mailto:smyhm1@nottingham.edu.cn). You can also view my publications on [OpenReview](https://openreview.net/profile?id=~Haofeng_Ma1), connect with me on [LinkedIn](https://www.linkedin.com/in/haofeng-ma-a08352364), or view my work on [GitHub](https://github.com/MarkyMarkMa).

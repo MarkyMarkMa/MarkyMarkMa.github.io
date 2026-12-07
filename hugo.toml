@@ -13,7 +13,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Haofeng Ma"
-  info = ["Undergraduate Researcher", "University of Nottingham Ningbo China"]
+  info = ["Mathematics · Time-Series Forecasting · AI Agents"]
   description = "Haofeng Ma's academic homepage — time-series forecasting, deep learning, AI agents, and quantitative finance."
   keywords = "Haofeng Ma, time-series forecasting, deep learning, AI agents, large language models, quantitative finance"
   avatarURL = "images/avatar.svg"
@@ -42,9 +42,15 @@ disableKinds = ["taxonomy", "term"]
   url = "https://www.linkedin.com/in/haofeng-ma-a08352364"
 
 [[params.social]]
+  name = "OpenReview"
+  icon = "fa-solid fa-graduation-cap fa-2x"
+  weight = 4
+  url = "https://openreview.net/profile?id=~Haofeng_Ma1"
+
+[[params.social]]
   name = "CV"
   icon = "fa-solid fa-file-lines fa-2x"
-  weight = 4
+  weight = 5
   url = "/cv/Haofeng_Ma_CV.pdf"
 
 [languages.en]
@@ -57,7 +63,7 @@ disableKinds = ["taxonomy", "term"]
 
   [languages.en.params]
     author = "Haofeng Ma"
-    info = ["Undergraduate Researcher", "University of Nottingham Ningbo China"]
+    info = ["Mathematics · Time-Series Forecasting · AI Agents"]
     description = "Haofeng Ma's academic homepage — time-series forecasting, deep learning, AI agents, and quantitative finance."
     keywords = "Haofeng Ma, time-series forecasting, deep learning, AI agents, large language models, quantitative finance"
 
@@ -77,8 +83,13 @@ disableKinds = ["taxonomy", "term"]
     url = "publications/"
 
   [[languages.en.menu.main]]
-    name = "About Me"
+    name = "Projects"
     weight = 4
+    url = "projects/"
+
+  [[languages.en.menu.main]]
+    name = "About Me"
+    weight = 5
     url = "about/"
 
 [languages.zh]
@@ -91,7 +102,7 @@ disableKinds = ["taxonomy", "term"]
 
   [languages.zh.params]
     author = "麻豪峰"
-    info = ["本科生研究者", "宁波诺丁汉大学"]
+    info = ["数学 · 时间序列预测 · AI 智能体"]
     description = "麻豪峰的个人学术主页，研究方向包括时间序列预测、深度学习、智能体、大语言模型与金融量化。"
     keywords = "麻豪峰, 时间序列预测, 深度学习, 智能体, 大语言模型, 金融量化"
 
@@ -111,6 +122,11 @@ disableKinds = ["taxonomy", "term"]
     url = "publications/"
 
   [[languages.zh.menu.main]]
-    name = "关于我"
+    name = "项目"
     weight = 4
+    url = "projects/"
+
+  [[languages.zh.menu.main]]
+    name = "关于我"
+    weight = 5
     url = "about/"

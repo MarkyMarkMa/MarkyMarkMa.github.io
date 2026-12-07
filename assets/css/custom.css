@@ -68,6 +68,19 @@
   color: var(--hm-muted);
 }
 
+.research-authors {
+  margin: 0 0 1.2rem;
+  color: var(--hm-muted);
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.research-authors strong {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
 body.colorscheme-dark .research-entry {
   border-color: #424242;
 }
@@ -137,5 +150,42 @@ body.colorscheme-dark .research-collaboration {
   .news-item {
     grid-template-columns: 1fr;
     gap: 0.4rem;
+  }
+}
+
+.research-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1.2rem 0 0;
+}
+
+.research-links a {
+  display: inline-block;
+  padding: 0.25rem 0.9rem;
+  border: 0.1rem solid var(--hm-border);
+  border-radius: 0.4rem;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.research-links a:hover {
+  border-color: var(--hm-accent);
+}
+
+body.colorscheme-dark .research-links a {
+  border-color: #424242;
+}
+
+body.colorscheme-dark .research-links a:hover {
+  border-color: var(--hm-accent-dark);
+}
+
+@media (prefers-color-scheme: dark) {
+  body.colorscheme-auto .research-links a {
+    border-color: #424242;
+  }
+  body.colorscheme-auto .research-links a:hover {
+    border-color: var(--hm-accent-dark);
   }
 }

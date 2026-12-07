@@ -22,8 +22,7 @@ slug = "about"
 ## 教育经历
 
 **宁波诺丁汉大学**  
-数学与应用数学，2024–2028  
-均分：74/100 · GPA：4.0
+数学与应用数学，2024–2028
 
 相关课程包括核心数学、应用数学、代数、概率与统计、数学软件和基础物理。
 
@@ -33,4 +32,4 @@ Python · MATLAB · LaTeX · 学术英语写作
 
 ## 联系方式
 
-欢迎通过[邮箱](mailto:smyhm1@nottingham.edu.cn)与我联系，也可以在 [LinkedIn](https://www.linkedin.com/in/haofeng-ma-a08352364) 与我建立联系，或在 [GitHub](https://github.com/MarkyMarkMa) 查看我的项目。
+欢迎通过[邮箱](mailto:smyhm1@nottingham.edu.cn)与我联系，也可以前往 [OpenReview](https://openreview.net/profile?id=~Haofeng_Ma1) 查看我的论文记录，在 [LinkedIn](https://www.linkedin.com/in/haofeng-ma-a08352364) 与我建立联系，或在 [GitHub](https://github.com/MarkyMarkMa) 查看我的项目。
