@@ -7,19 +7,6 @@ slug = "publications"
 <p class="page-intro">Here is a list of my research publications and manuscripts. See also my <a href="https://openreview.net/profile?id=~Haofeng_Ma1" target="_blank" rel="noopener">OpenReview</a> profile.</p>
 
 <div class="research-list">
-  <article class="research-entry" id="tsflab">
-    <h2>TSFLab: A Self-Improving, Agent-Agnostic Workbench for Time Series Forecasting Research</h2>
-    <p class="research-meta"><span class="research-venue">arXiv Preprint (2026)</span></p>
-    <p class="research-authors">ChengAo Shen, Yanjun Zhao, Haoxin Liu, Bonnie Chen, <strong>Miles Ma</strong>, Dongjin Song, Hanghang Tong, Qingsong Wen, Jingrui He, Jingchao Ni</p>
-    <p>TSFLab is a self-improving, agent-agnostic workbench that equips coding agents with structured time-series forecasting knowledge, 326 reproduced models, 72 components, 93 datasets, and a unified experiment runner for low-cost reproduction, benchmarking, and method development.</p>
-    <p class="research-links">
-      <a href="https://arxiv.org/abs/2610.40901" target="_blank" rel="noopener">arXiv</a>
-      <a href="https://huggingface.co/papers/2610.40901" target="_blank" rel="noopener">HF Paper</a>
-      <a href="https://github.com/D2I-Group/TSFLab" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://pypi.org/project/tsflab/" target="_blank" rel="noopener">PyPI</a>
-    </p>
-  </article>
-
   <article class="research-entry" id="phat">
     <h2>PHAT: Modeling Period Heterogeneity for Multivariate Time Series Forecasting</h2>
     <p class="research-meta"><span class="research-venue">ICLR 2026 Poster</span></p>

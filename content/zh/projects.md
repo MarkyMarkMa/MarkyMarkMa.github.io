@@ -7,17 +7,6 @@ slug = "projects"
 <p class="page-intro">以下是我参与共创或独立开发的开源工具与科研基础设施项目。</p>
 
 <div class="research-list">
-  <article class="research-entry" id="tsflab-project">
-    <h2>TSFLab</h2>
-    <p class="research-meta"><span class="research-venue">共创作者</span><span>时间序列预测 × AI 智能体</span></p>
-    <p>与具体编程智能体解耦、可自我演进的时间序列预测科研工作台，为 Claude Code、Codex 等智能体提供 326 个已验证模型、72 个模块化组件、93 个数据集以及统一的实验运行工具。</p>
-    <p class="research-links">
-      <a href="https://github.com/D2I-Group/TSFLab" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://arxiv.org/abs/2610.40901" target="_blank" rel="noopener">arXiv</a>
-      <a href="https://pypi.org/project/tsflab/" target="_blank" rel="noopener">PyPI</a>
-    </p>
-  </article>
-
   <article class="research-entry" id="textus">
     <h2>Textus</h2>
     <p class="research-meta"><span class="research-venue">共创作者</span><span>集成写作环境 · 开源项目</span></p>

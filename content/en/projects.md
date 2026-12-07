@@ -7,17 +7,6 @@ slug = "projects"
 <p class="page-intro">Selected open-source tools and research infrastructure I have co-created or built.</p>
 
 <div class="research-list">
-  <article class="research-entry" id="tsflab-project">
-    <h2>TSFLab</h2>
-    <p class="research-meta"><span class="research-venue">Co-creator</span><span>Time-Series Forecasting × AI Agents</span></p>
-    <p>An agent-agnostic, self-improving research workbench for time-series forecasting. It equips coding agents (Claude Code, Codex, etc.) with verified implementations of 326 models, 72 modular components, 93 datasets, and a standardized experiment runner.</p>
-    <p class="research-links">
-      <a href="https://github.com/D2I-Group/TSFLab" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://arxiv.org/abs/2610.40901" target="_blank" rel="noopener">arXiv</a>
-      <a href="https://pypi.org/project/tsflab/" target="_blank" rel="noopener">PyPI</a>
-    </p>
-  </article>
-
   <article class="research-entry" id="textus">
     <h2>Textus</h2>
     <p class="research-meta"><span class="research-venue">Co-creator</span><span>Integrated Writing Environment · Open Source</span></p>
