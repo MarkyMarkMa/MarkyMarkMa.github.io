@@ -15,6 +15,7 @@ slug = "publications"
     <p class="research-links">
       <a href="https://arxiv.org/pdf/2602.00654" target="_blank" rel="noopener">PDF</a>
       <a href="https://arxiv.org/abs/2602.00654" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://github.com/PoorOtterBob/PHAT" target="_blank" rel="noopener">GitHub</a>
     </p>
   </article>
 
